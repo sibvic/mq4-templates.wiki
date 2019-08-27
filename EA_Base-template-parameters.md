@@ -111,7 +111,7 @@ Take profit value. The unit will be defined by the Take profit type parameter.
 
 Magic number of orders
 
-## Start time in hhmmss format and Stop time in hhmmss format
+## Start time in hhmmss format and Stop time in hhmmss or hh:mm:ss formats
 
 Start of the trading time and stop of the trading time. hhmmss format is used. Use the same value to all-day trading.
 
@@ -123,7 +123,7 @@ Whether to limit trading based on day of the week.
 
 Start day for the trading
 
-## Start time in hhmmss format
+## Start time in hhmmss or hh:mm:ss formats
 
 Start time for the trading.
 
@@ -131,7 +131,7 @@ Start time for the trading.
 
 Stop day for the trading.
 
-## Stop time in hhmmss format
+## Stop time in hhmmss or hh:mm:ss formats
 
 Stop time for the trading.
 
