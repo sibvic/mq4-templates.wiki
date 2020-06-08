@@ -16,12 +16,12 @@ Position size. The unit is defined by the Position size type parameter
 
 Unit for the Position size parameter.
 
-* $. Position size defined in the amount of currency to be spend on the lot using the current leverage;
-* In contracts. Absolute number of contracts;
-* % of equity. $ of equity to be spend on the lot using the current leverage;
-* Risk in % of equity. Maximum affordable loss in % of equity. Calculated using the stop loss and the currect equity. After the stop loss hit you will lose around the specified % of equity.
+* $. Position size defined in the amount of currency to be spent on the lot using the current leverage;
+* In contracts. The absolute number of contracts;
+* % of equity. $ of equity to be spent on the lot using the current leverage;
+* Risk in % of equity. Maximum affordable loss in % of equity. Calculated using the stop loss and the correct equity. After the stop loss hit you will lose around the specified % of equity.
 
-    lot_size = (equity * lots / 100) / (stop_distance * unit_cost)
+     lot_size = (equity * lots / 100) / (stop_distance * unit_cost)
 
 ## Slippage, points
 
@@ -29,7 +29,7 @@ Used slippage in points.
 
 ## What trades should be taken
 
-This parameter allows to limit trading to long/short only.
+This parameter allows limiting trading to long/short only.
 
 ## Logic type
 
