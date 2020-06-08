@@ -21,7 +21,8 @@ Unit for the Position size parameter.
 * % of equity. $ of equity to be spent on the lot using the current leverage;
 * Risk in % of equity. Maximum affordable loss in % of equity. Calculated using the stop loss and the correct equity. After the stop loss hit you will lose around the specified % of equity.
 
-     lot_size = (equity * lots / 100) / (stop_distance * unit_cost)
+ 
+    lot_size = (equity * lots / 100) / (stop_distance * unit_cost)
 
 ## Slippage, points
 
